@@ -64,7 +64,7 @@ Disallow: /admin
 
 Sitemap: https://thailotterycheck.online/sitemap.xml`;
   } else if (path === '/ads.txt') {
-    content = `google.com, pub-9876543210123456, DIRECT, f08c47fec0942fa0`;
+    content = `google.com, pub-1476854317727312, DIRECT, f08c47fec0942fa0`;
   }
 
   return (

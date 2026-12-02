@@ -1,7 +1,7 @@
 import { FAQItem, KeywordItem, LotteryDrawResult, AdminSettings, PageMetadata } from '../types';
 
 export const DEFAULT_ADMIN_SETTINGS: AdminSettings = {
-  adsensePublisherId: 'pub-9876543210123456',
+  adsensePublisherId: 'pub-1476854317727312',
   adsEnabled: true,
   vignetteAdsEnabled: true,
   autoAdsEnabled: true,
