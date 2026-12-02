@@ -1,0 +1,1309 @@
+# THAILOTTERYCHECK — ADVANCED SEO, PREMIUM UI AND AUTOMATED ADVERTISING PLATFORM
+
+Act as a senior full-stack developer, professional UI/UX designer, technical SEO expert, Thai-language content specialist, cloud engineer and Google AdSense monetization specialist.
+
+Update and complete my existing ThaiLotteryCheck project according to all the following requirements.
+
+## 1. PROJECT INFORMATION
+
+Website name: ThaiLotteryCheck
+
+Purchased production domain:
+https://thailotterycheck.online
+
+External lottery checking destination:
+https://thethaiger.com/thai-lottery
+
+Official government verification website:
+https://www.glo.or.th/
+
+Primary language: Thai
+
+Secondary language: English
+
+Target country: Thailand
+
+International audience: People searching for Thai Government Lottery results worldwide.
+
+Timezone: Asia/Bangkok
+
+Primary revenue source: Google AdSense.
+
+Optional native Android revenue source: Google AdMob.
+
+The website must operate automatically through cloud hosting, without requiring my personal computer to remain online.
+
+## 2. MAIN WEBSITE BUSINESS MODEL
+
+Create an independent Thai lottery information website with excellent organic search optimization.
+
+Users should discover the website through Google Search, read useful information and access The Thaiger's external lottery checking service.
+
+The main revenue must come from legitimate advertising impressions on ThaiLotteryCheck.
+
+Do not require a lottery results API for the initial release.
+
+Do not use unauthorized scraping.
+
+Do not collect lottery ticket numbers when the actual checking is performed on an external website.
+
+Maintain an optional architecture for future authorized data integration.
+
+## 3. PREMIUM AND ATTRACTIVE UI DESIGN
+
+Create an exceptionally attractive, modern, luxurious and professional Thai website.
+
+Use the following premium color palette:
+
+- Royal Emerald: #072C23
+- Jade Green: #096344
+- Luxury Gold: #E9C36C
+- Champagne Gold: #FCF5E5
+- Pearl White: #F7F8F4
+- Midnight Navy: #101B2D
+
+Use:
+
+- Premium emerald and gold gradients.
+- Beautiful lottery ticket illustrations.
+- Subtle Thai-inspired geometric decorations.
+- Elegant rounded cards.
+- Smooth animations.
+- Tasteful glassmorphism.
+- Professional icons.
+- Modern navigation.
+- Premium typography.
+- Light and dark themes.
+- Mobile-first design.
+- Responsive desktop and tablet layouts.
+
+Use Noto Sans Thai or Prompt for Thai typography and Inter for English.
+
+Create an original logo, favicon, PWA icons and social media graphics.
+
+Do not copy competitors' branding or government logos.
+
+The website should look like a professionally developed commercial digital platform rather than a basic advertising website.
+
+## 4. MAIN LOTTERY CHECKING BUTTON
+
+Create a large attractive gold and emerald button.
+
+Thai button text:
+
+ตรวจหวยทันที
+
+English button text:
+
+Check Lottery Now
+
+Display a clear explanation that the lottery checking service opens The Thaiger website.
+
+When clicked, navigate to:
+
+https://thethaiger.com/thai-lottery
+
+Allow official Google-managed vignette advertisements during eligible navigation.
+
+If Google serves an advertisement, allow the visitor to dismiss it and proceed to The Thaiger.
+
+If no advertisement is available, redirect directly.
+
+Do not use artificial advertisement countdowns, forced clicks or custom advertisement-only redirect screens.
+
+Do not prevent access because an advertisement failed to load.
+
+Preserve browser back navigation.
+
+## 5. HOMEPAGE STRUCTURE
+
+Build a premium homepage containing:
+
+- Original ThaiLotteryCheck logo.
+- Thai and English language switch.
+- Modern navigation.
+- Dark mode switch.
+- Add to Home Screen button.
+- Attractive hero section.
+- Clearly separated header advertisement.
+- Large lottery checking card.
+- Check Lottery Now button.
+- Today's Lottery button.
+- Historical Results button.
+- Government Lottery Information.
+- Verified draw schedule.
+- Prize category explanations.
+- Prize claiming instructions.
+- Guide explaining how to check tickets.
+- Frequently asked questions.
+- Useful original Thai content.
+- Multiple eligible advertisement placements.
+- PWA installation section.
+- Professional footer.
+
+Homepage main heading:
+
+ตรวจหวยออนไลน์ ตรวจสลากกินแบ่งรัฐบาลล่าสุด
+
+Secondary heading:
+
+ตรวจหวยง่าย รู้ผลทันที ครบทุกรางวัล
+
+Make the homepage immediately understandable to Thai visitors.
+
+## 6. LOTTERY NAVIGATION BUTTONS
+
+Create attractive navigation cards for:
+
+- ตรวจหวยวันนี้ — Check Today's Lottery
+- ตรวจหวยออนไลน์ — Online Lottery Checker
+- ตรวจหวยล่าสุด — Latest Lottery Checker
+- ตรวจลอตเตอรี่ — Check Lottery Ticket
+- ตรวจหวย 6 หลัก — Six-Digit Lottery Checker
+- ผลหวยล่าสุด — Latest Results
+- ตรวจหวยย้อนหลัง — Previous Results
+- ตรวจหวยทุกรางวัล — All Prize Categories
+- ตารางวันหวยออก — Lottery Draw Schedule
+- วิธีขึ้นเงินลอตเตอรี่ — Prize Claiming Guide
+- สลากกินแบ่งรัฐบาล — Government Lottery Information
+- คำถามที่พบบ่อย — Frequently Asked Questions
+
+Connect external lottery checking buttons to the verified The Thaiger URL.
+
+Connect informational buttons to useful original pages on ThaiLotteryCheck.
+
+Clearly identify external destinations.
+
+Do not create duplicate pages that exist only to redirect users to the same website.
+
+## 7. COMPLETE THAI SEO KEYWORD LIBRARY
+
+Create a centralized SEO keyword configuration and keyword research document.
+
+Use the following keyword groups naturally according to search intent.
+
+Do not place every keyword on every page.
+
+Validate actual search volume using Google Keyword Planner and Google Trends before assigning final priorities.
+
+### GROUP A — PRIMARY LOTTERY KEYWORDS
+
+ตรวจหวย
+ตรวจ หวย
+หวย
+หวยวันนี้
+ตรวจหวยวันนี้
+ตรวจหวยออนไลน์
+ตรวจหวยล่าสุด
+ผลหวย
+ผลหวยวันนี้
+ผลหวยล่าสุด
+ตรวจลอตเตอรี่
+ตรวจสลาก
+ตรวจสลากกินแบ่งรัฐบาล
+ผลสลากกินแบ่งรัฐบาล
+สลากกินแบ่งรัฐบาล
+ผลสลาก
+ผลสลากวันนี้
+ผลสลากล่าสุด
+หวยรัฐบาล
+ตรวจหวยรัฐบาล
+ผลหวยรัฐบาล
+หวยออกอะไร
+หวยออกอะไรวันนี้
+หวยงวดนี้
+หวยงวดล่าสุด
+ตรวจหวยงวดนี้
+ตรวจหวยงวดล่าสุด
+ผลหวยงวดนี้
+ผลหวยงวดล่าสุด
+ผลการออกรางวัล
+ตรวจผลรางวัล
+
+### GROUP B — CHECK LOTTERY KEYWORD VARIATIONS
+
+เช็คหวย
+เช็กหวย
+เช็คหวยวันนี้
+เช็กหวยวันนี้
+เช็คหวยออนไลน์
+เช็กหวยออนไลน์
+เช็คหวยล่าสุด
+เช็กหวยล่าสุด
+เช็คผลหวย
+เช็กผลหวย
+เช็คผลหวยวันนี้
+เช็คหวยรัฐบาล
+เช็กหวยรัฐบาล
+เช็คเลขหวย
+เช็คเลขลอตเตอรี่
+เช็กลอตเตอรี่
+เช็คลอตเตอรี่
+ตรวจเลขหวย
+ตรวจเลขลอตเตอรี่
+ตรวจเลขสลาก
+ตรวจสลากกินแบ่ง
+เช็คผลสลาก
+เช็กผลสลากกินแบ่งรัฐบาล
+ตรวจผลสลากกินแบ่งรัฐบาล
+ตรวจรางวัลสลากกินแบ่งรัฐบาล
+เช็ครางวัลลอตเตอรี่
+ตรวจผลลอตเตอรี่
+ตรวจหวยเลขสลาก
+ตรวจหวยผ่านเว็บ
+ตรวจหวยผ่านอินเทอร์เน็ต
+
+### GROUP C — FREE AND ONLINE SEARCH KEYWORDS
+
+ตรวจหวยฟรี
+ตรวจหวยออนไลน์ฟรี
+ตรวจหวยฟรีออนไลน์
+ตรวจหวยผ่านมือถือ
+ตรวจหวยบนมือถือ
+ตรวจหวยผ่านโทรศัพท์
+ตรวจหวยไม่ต้องสมัครสมาชิก
+ตรวจหวยไม่ต้องโหลดแอป
+เว็บตรวจหวย
+เว็บไซต์ตรวจหวย
+เว็บตรวจหวยออนไลน์
+เว็บตรวจลอตเตอรี่
+เว็บเช็คหวย
+เว็บดูผลหวย
+เว็บดูผลสลากกินแบ่งรัฐบาล
+ตรวจหวยง่ายๆ
+ตรวจหวยด้วยตัวเอง
+ตรวจหวยด้วยเลขสลาก
+วิธีตรวจหวยออนไลน์
+วิธีเช็คหวยออนไลน์
+ดูผลหวยออนไลน์
+ดูผลสลากออนไลน์
+ตรวจหวยผ่านเว็บไซต์
+ตรวจหวยสะดวก
+ตรวจหวยทุกงวด
+
+Only use claims that accurately describe the website or clearly identified external service.
+
+### GROUP D — LOTTERY NUMBER AND PRIZE KEYWORDS
+
+ตรวจหวย 6 หลัก
+ตรวจหวย6หลัก
+ตรวจหวยเลข 6 หลัก
+ตรวจลอตเตอรี่ 6 หลัก
+ตรวจสลาก 6 หลัก
+ตรวจหวยทุกรางวัล
+ตรวจหวยครบทุกรางวัล
+ตรวจหวยรางวัลที่ 1
+ตรวจหวยรางวัลที่ 2
+ตรวจหวยรางวัลที่ 3
+ตรวจหวยรางวัลที่ 4
+ตรวจหวยรางวัลที่ 5
+รางวัลที่ 1
+รางวัลที่ 2
+รางวัลที่ 3
+รางวัลที่ 4
+รางวัลที่ 5
+ผลรางวัลที่ 1
+ผลหวยรางวัลที่ 1
+เลขท้าย 2 ตัว
+เลขท้ายสองตัว
+ผลเลขท้าย 2 ตัว
+ตรวจเลขท้าย 2 ตัว
+เลขท้าย 3 ตัว
+เลขท้ายสามตัว
+ตรวจเลขท้าย 3 ตัว
+เลขหน้า 3 ตัว
+เลขหน้าสามตัว
+ตรวจเลขหน้า 3 ตัว
+รางวัลข้างเคียงรางวัลที่ 1
+ตรวจรางวัลข้างเคียง
+รางวัลสลากกินแบ่งรัฐบาล
+เงินรางวัลลอตเตอรี่
+เงินรางวัลหวยรัฐบาล
+ลอตเตอรี่รางวัลที่หนึ่ง
+สลากกินแบ่งรัฐบาลรางวัลที่หนึ่ง
+
+Use these keywords primarily on the prize category information page.
+
+### GROUP E — HISTORICAL LOTTERY KEYWORDS
+
+ตรวจหวยย้อนหลัง
+หวยย้อนหลัง
+ผลหวยย้อนหลัง
+ผลสลากย้อนหลัง
+สลากกินแบ่งรัฐบาลย้อนหลัง
+ตรวจหวยย้อนหลังทุกงวด
+ตรวจหวยรัฐบาลย้อนหลัง
+ตรวจลอตเตอรี่ย้อนหลัง
+ดูผลหวยย้อนหลัง
+เช็คหวยย้อนหลัง
+ผลหวยงวดก่อน
+ผลหวยเดือนที่แล้ว
+ตรวจหวยเดือนที่แล้ว
+ผลหวยปีที่แล้ว
+ตรวจหวยปีก่อน
+ประวัติผลสลากกินแบ่งรัฐบาล
+ประวัติผลหวยรัฐบาล
+ข้อมูลผลหวยย้อนหลัง
+ผลหวยย้อนหลังตามวันที่
+ตรวจหวยย้อนหลังตามวันที่
+ตรวจหวยงวดที่ผ่านมา
+ผลสลากกินแบ่งรัฐบาลย้อนหลังทุกงวด
+ตรวจหวยย้อนหลัง 2567
+ตรวจหวยย้อนหลัง 2568
+ตรวจหวยย้อนหลัง 2569
+ตรวจหวยย้อนหลัง 2570
+
+Generate year variations only when useful and supported by actual authorized information or meaningful guidance.
+
+Do not publish fake archives.
+
+### GROUP F — LOTTERY DRAW DATE AND SCHEDULE KEYWORDS
+
+หวยออกวันไหน
+หวยออกกี่โมง
+หวยออกวันนี้ไหม
+วันนี้หวยออกไหม
+วันนี้หวยออกหรือไม่
+สลากกินแบ่งรัฐบาลออกวันไหน
+สลากกินแบ่งรัฐบาลออกกี่โมง
+วันหวยออก
+วันออกสลากกินแบ่งรัฐบาล
+ตารางหวยออก
+ตารางวันหวยออก
+ปฏิทินหวย
+ปฏิทินหวยรัฐบาล
+ปฏิทินสลากกินแบ่งรัฐบาล
+กำหนดการออกรางวัล
+กำหนดการหวยออก
+หวยงวดหน้าออกวันไหน
+หวยงวดถัดไป
+หวยออกวันอะไร
+ตรวจหวยวันที่ 1
+ตรวจหวยวันที่ 16
+หวยออกวันที่ 1
+หวยออกวันที่ 16
+วันประกาศผลหวย
+เวลาออกรางวัลสลากกินแบ่งรัฐบาล
+
+Only show schedules verified against authoritative sources.
+
+Do not assume every draw occurs on the first and sixteenth of each month because exceptions may apply.
+
+### GROUP G — PRIZE CLAIMING KEYWORDS
+
+วิธีขึ้นเงินลอตเตอรี่
+ขึ้นเงินลอตเตอรี่
+ขึ้นเงินหวย
+ขึ้นเงินสลากกินแบ่งรัฐบาล
+วิธีขึ้นเงินหวย
+วิธีขึ้นเงินรางวัล
+ถูกรางวัลทำอย่างไร
+ถูกหวยทำอย่างไร
+ถูกลอตเตอรี่ทำอย่างไร
+ถูกหวยขึ้นเงินที่ไหน
+ขึ้นเงินลอตเตอรี่ที่ไหน
+ลอตเตอรี่ขึ้นเงินได้ที่ไหน
+ขึ้นเงินรางวัลสลากกินแบ่งรัฐบาล
+วิธีรับเงินรางวัลสลากกินแบ่งรัฐบาล
+เอกสารขึ้นเงินลอตเตอรี่
+เอกสารรับเงินรางวัล
+ขั้นตอนขึ้นเงินลอตเตอรี่
+ขึ้นเงินหวยใช้เอกสารอะไร
+ขึ้นเงินลอตเตอรี่ใช้บัตรประชาชนไหม
+ขึ้นเงินลอตเตอรี่ภายในกี่วัน
+ลอตเตอรี่หมดอายุเมื่อไหร่
+ระยะเวลาขึ้นเงินลอตเตอรี่
+ขึ้นเงินรางวัลที่ 1
+ขึ้นเงินรางวัลเลขท้าย 2 ตัว
+ขึ้นเงินรางวัลเลขท้าย 3 ตัว
+ค่าธรรมเนียมขึ้นเงินลอตเตอรี่
+ภาษีเงินรางวัลลอตเตอรี่
+
+Create an original helpful prize claiming guide with current verified official information.
+
+### GROUP H — GOVERNMENT LOTTERY INFORMATION KEYWORDS
+
+สำนักงานสลากกินแบ่งรัฐบาล
+สำนักงานสลาก
+กองสลาก
+ผลหวยกองสลาก
+ผลสลากรัฐบาล
+ผลรางวัลสลากรัฐบาล
+ข้อมูลสลากกินแบ่งรัฐบาล
+ข้อมูลหวยรัฐบาล
+การออกรางวัลสลากกินแบ่งรัฐบาล
+วิธีตรวจสลากกินแบ่งรัฐบาล
+วิธีตรวจลอตเตอรี่
+วิธีอ่านผลหวย
+วิธีดูเลขลอตเตอรี่
+ประเภทเงินรางวัลลอตเตอรี่
+ประเภทเงินรางวัลสลากกินแบ่งรัฐบาล
+จำนวนรางวัลสลากกินแบ่งรัฐบาล
+เงินรางวัลสลากกินแบ่งรัฐบาล
+สลากกินแบ่งรัฐบาลไทย
+ลอตเตอรี่รัฐบาลไทย
+
+Use these keywords for informational content.
+
+Do not imply official government affiliation.
+
+### GROUP I — QUESTION-BASED SEARCH KEYWORDS
+
+หวยวันนี้ออกอะไร
+หวยงวดนี้ออกอะไร
+หวยล่าสุดออกอะไร
+วันนี้หวยออกเลขอะไร
+รางวัลที่ 1 ออกอะไร
+เลขท้าย 2 ตัวออกอะไร
+เลขท้าย 3 ตัวออกอะไร
+เลขหน้า 3 ตัวออกอะไร
+ตรวจหวยที่ไหน
+ตรวจหวยยังไง
+ตรวจลอตเตอรี่ยังไง
+เช็คหวยยังไง
+ตรวจหวยออนไลน์ได้ที่ไหน
+ตรวจหวยใช้เลขอะไร
+ตรวจหวยย้อนหลังได้ไหม
+ถูกรางวัลดูตรงไหน
+ลอตเตอรี่ดูรางวัลยังไง
+หวยออกแล้วหรือยัง
+ตรวจผลหวยได้เมื่อไหร่
+สลากกินแบ่งรัฐบาลมีกี่รางวัล
+รางวัลลอตเตอรี่มีอะไรบ้าง
+หวยออกกี่ครั้งต่อเดือน
+ถูกหวยแล้วต้องทำอะไร
+
+Use natural answers in relevant FAQ sections.
+
+Do not publish misleading answers to current-result questions when the website only provides an external link.
+
+### GROUP J — MOBILE AND PWA KEYWORDS
+
+แอปตรวจหวย
+แอพตรวจหวย
+แอปเช็คหวย
+แอพเช็คหวย
+แอปตรวจลอตเตอรี่
+แอพตรวจลอตเตอรี่
+แอปดูผลหวย
+ตรวจหวยบนมือถือ
+ตรวจหวยมือถือ
+เว็บตรวจหวยสำหรับมือถือ
+ตรวจหวย Android
+ตรวจหวย iPhone
+ตรวจหวย iOS
+ตรวจหวยไม่ต้องดาวน์โหลด
+ตรวจหวยไม่ต้องติดตั้งแอป
+ติดตั้งแอปตรวจหวย
+เพิ่มเว็บตรวจหวยไปหน้าจอหลัก
+ทางลัดตรวจหวย
+แจ้งเตือนผลหวย
+แจ้งเตือนผลสลากกินแบ่งรัฐบาล
+
+Only target app-related phrases if the corresponding PWA or application feature is available.
+
+### GROUP K — ENGLISH SEO KEYWORDS
+
+Thai lottery
+Thailand lottery
+Thai lotto
+Thailand lotto
+Thai lottery results
+Thailand lottery results
+Thai lottery today
+Thailand lottery today
+Thai lottery result today
+Thai lottery results today
+Thailand lottery results today
+Thai government lottery
+Thailand government lottery
+Thai government lottery results
+Thai government lottery results today
+Thai lottery checker
+Thai lottery ticket checker
+Thailand lottery checker
+Thai lotto checker
+Thai lottery check
+Thai lottery online check
+Check Thai lottery online
+Check Thailand lottery results
+Thai lottery winning numbers
+Thailand lottery winning numbers
+Latest Thai lottery results
+Latest Thailand lottery results
+Thai lottery previous results
+Thai lottery historical results
+Thai lottery result history
+Thai lottery archive
+Thai lottery draw date
+Thai lottery draw time
+Thai lottery schedule
+Thailand lottery schedule
+Next Thai lottery draw
+Thai lottery six digit checker
+Thai lottery 6 digit check
+Thai lottery prize information
+Thai lottery first prize
+Thai lottery prize categories
+Thai lottery last two digits
+Thai lottery last three digits
+Thai lottery prize claim
+How to claim Thai lottery prize
+How to check Thai lottery ticket
+How to check Thailand lottery online
+Thai lottery results website
+Thai lottery mobile checker
+Thai lottery results app
+Free Thai lottery checker
+Thai lottery checker without registration
+
+### GROUP L — BRAND KEYWORDS
+
+ThaiLotteryCheck
+Thai Lottery Check
+ThaiLotteryCheck Online
+ThaiLotteryCheck.online
+thailotterycheck.online
+ThaiLotteryCheck ตรวจหวย
+ThaiLotteryCheck ตรวจหวยออนไลน์
+ThaiLotteryCheck ผลหวย
+ThaiLotteryCheck ผลสลาก
+ThaiLotteryCheck หวยรัฐบาล
+ตรวจหวย ThaiLotteryCheck
+เว็บตรวจหวย ThaiLotteryCheck
+
+## 8. DATE-SPECIFIC SEO STRATEGY
+
+Create a reusable keyword generation system based on real lottery draw dates.
+
+Support Thai month names:
+
+มกราคม
+กุมภาพันธ์
+มีนาคม
+เมษายน
+พฤษภาคม
+มิถุนายน
+กรกฎาคม
+สิงหาคม
+กันยายน
+ตุลาคม
+พฤศจิกายน
+ธันวาคม
+
+Support abbreviated Thai month names where appropriate.
+
+Generate relevant keyword patterns using actual draw dates:
+
+ตรวจหวย [วัน] [เดือน] [ปี พ.ศ.]
+
+ตรวจหวย[วัน][เดือน][ปี พ.ศ.]
+
+ผลหวย [วัน] [เดือน] [ปี พ.ศ.]
+
+หวย [วัน] [เดือน] [ปี พ.ศ.]
+
+ตรวจลอตเตอรี่ [วัน] [เดือน] [ปี พ.ศ.]
+
+ผลสลากกินแบ่งรัฐบาล [วัน] [เดือน] [ปี พ.ศ.]
+
+ตรวจหวยงวดวันที่ [วัน] [เดือน] [ปี พ.ศ.]
+
+Thai lottery results [actual date]
+
+Thailand lottery results [actual date]
+
+Thai lottery winning numbers [actual date]
+
+Support Thai Buddhist Era years and Gregorian years.
+
+Create date-specific indexed pages only when the page contains independently useful, accurate and substantial information.
+
+Do not generate hundreds of empty pages or duplicate redirect pages.
+
+Do not claim to display winning numbers unless authorized verified data is actually available.
+
+## 9. KEYWORD MAPPING
+
+Create a documented keyword-to-page mapping.
+
+Homepage:
+
+Target ตรวจหวย, ตรวจหวยออนไลน์, ตรวจหวยวันนี้ and ThaiLotteryCheck.
+
+Lottery checking guide:
+
+Target ตรวจลอตเตอรี่, ตรวจหวย 6 หลัก and วิธีตรวจหวยออนไลน์.
+
+Historical results guide:
+
+Target ตรวจหวยย้อนหลัง, ผลหวยย้อนหลัง and สลากกินแบ่งรัฐบาลย้อนหลัง.
+
+Lottery schedule:
+
+Target หวยออกวันไหน, หวยออกกี่โมง and ตารางหวยออก.
+
+Prize guide:
+
+Target รางวัลที่ 1, เลขท้าย 2 ตัว, เลขท้าย 3 ตัว and other prize categories.
+
+Prize claiming guide:
+
+Target วิธีขึ้นเงินลอตเตอรี่, ขึ้นเงินหวย and relevant question-based searches.
+
+Installation guide:
+
+Target แอปตรวจหวย, ตรวจหวยผ่านมือถือ and ติดตั้งแอปตรวจหวย.
+
+English homepage:
+
+Target Thai lottery results, Thai lottery checker and Thailand lottery results today, with clear disclosure about the external checking service.
+
+Assign one primary search intent per page.
+
+Avoid keyword cannibalization.
+
+## 10. SEO WEBSITE STRUCTURE
+
+Create the following public pages:
+
+/ — Thai homepage
+
+/check — Lottery checking guide
+
+/history — Historical lottery checking guide
+
+/schedule — Verified draw schedule
+
+/prizes — Lottery prize categories
+
+/claim-prize — Prize claiming guide
+
+/how-to-check — How to check a lottery ticket
+
+/install — PWA installation guide
+
+/faq — Frequently asked questions
+
+/about — About ThaiLotteryCheck
+
+/contact — Contact information
+
+/privacy — Privacy Policy
+
+/terms — Terms and Conditions
+
+/cookies — Cookie Policy
+
+/disclaimer — Independent website disclaimer
+
+/data-sources — Data source attribution
+
+/en — English homepage
+
+/en/check — English lottery checking guide
+
+/en/history — Historical checking guide
+
+/en/schedule — Lottery schedule
+
+/en/prizes — Prize information
+
+/en/claim-prize — Prize claiming information
+
+/admin — Secure administrator dashboard
+
+Do not publish pages without meaningful content.
+
+## 11. OPTIMIZED HOMEPAGE METADATA
+
+Thai homepage SEO title:
+
+ตรวจหวยออนไลน์ ตรวจลอตเตอรี่ ผลหวยล่าสุด | ThaiLotteryCheck
+
+Thai meta description:
+
+ตรวจหวยออนไลน์ฟรีผ่าน ThaiLotteryCheck พร้อมลิงก์ตรวจสลากกินแบ่งรัฐบาลล่าสุด วิธีตรวจลอตเตอรี่ ตรวจหวยย้อนหลัง และข้อมูลการขึ้นเงินรางวัล
+
+Thai H1:
+
+ตรวจหวยออนไลน์ ตรวจสลากกินแบ่งรัฐบาล
+
+English homepage SEO title:
+
+Thai Lottery Check & Results Guide | ThaiLotteryCheck
+
+English meta description:
+
+Check Thai Government Lottery tickets through our external lottery checker. Find draw schedules, prize information and historical checking guides.
+
+Canonical URL:
+
+https://thailotterycheck.online/
+
+Generate unique, accurate metadata for every substantial page.
+
+Do not claim that results are displayed directly on ThaiLotteryCheck when they are checked on The Thaiger.
+
+## 12. ADVANCED TECHNICAL SEO
+
+Implement all of the following:
+
+- Server-side rendering or static pre-rendering.
+- Fully indexable public HTML.
+- Unique title tags.
+- Unique meta descriptions.
+- Semantic HTML.
+- Correct heading hierarchy.
+- Canonical URLs.
+- Thai and English hreflang tags.
+- Automatic XML sitemap.
+- robots.txt.
+- Breadcrumb navigation.
+- BreadcrumbList structured data.
+- WebSite structured data.
+- Organization structured data where appropriate.
+- Article structured data for eligible guides.
+- Open Graph metadata.
+- Social sharing images.
+- Descriptive image alt text.
+- Mobile-first optimization.
+- Clean URL structure.
+- Correct HTTP status codes.
+- Custom 404 page.
+- HTTPS.
+- Permanent canonical host redirects.
+- Internal linking between relevant pages.
+- Accessible HTML links.
+
+Do not generate fake ratings or fake reviews.
+
+Do not use hidden keyword blocks or keyword stuffing.
+
+Do not use the obsolete meta keywords tag as a ranking strategy.
+
+Do not create doorway pages or mass-generated low-value pages.
+
+Do not copy competitor content.
+
+## 13. AUTOMATIC SEO MANAGEMENT
+
+Create an SEO management module in the administrator dashboard.
+
+Include:
+
+- SEO titles.
+- Meta descriptions.
+- Canonical URLs.
+- Page indexing settings.
+- Keyword library.
+- Keyword-to-page mapping.
+- Page content management.
+- Search Console performance.
+- Search impressions.
+- Organic clicks.
+- Average search position.
+- Search click-through rate.
+- Keyword performance history.
+- Sitemap status.
+- Broken link monitoring.
+- Duplicate metadata detection.
+- Content update timestamps.
+
+Support authorized Google Search Console API integration.
+
+Do not fabricate search rankings or keyword volumes.
+
+Allow CSV imports of actual keyword research data.
+
+When keyword data is available, allow sorting by:
+
+- Monthly search volume.
+- Competition.
+- Keyword difficulty.
+- Search intent.
+- Search trend.
+- Organic impressions.
+- Organic clicks.
+- Business relevance.
+
+Create weekly and monthly SEO performance summaries where authorized data is available.
+
+Provide recommendations based on actual performance rather than automatically stuffing new keywords into public pages.
+
+## 14. GOOGLE TRENDS AND KEYWORD RESEARCH
+
+Provide administrator instructions for:
+
+Google Trends:
+https://trends.google.com/trends/?geo=TH
+
+Google Keyword Planner:
+https://ads.google.com/
+
+Google Search Console:
+https://search.google.com/search-console/
+
+Compare keyword popularity specifically in Thailand.
+
+Support importing actual keyword research exports.
+
+Identify:
+
+- High-volume general searches.
+- Trending draw-specific searches.
+- Lower-competition long-tail queries.
+- Question-based searches.
+- Mobile-focused searches.
+- English-language international searches.
+
+Do not invent search volume estimates.
+
+Do not automatically create a page for every trending keyword.
+
+Exclude irrelevant or misleading keywords, including lottery purchase offers, unauthorized betting services, guaranteed winning numbers, lottery predictions, casino bonuses and unrelated gambling promotions.
+
+## 15. GOOGLE ADSENSE ADVERTISING SYSTEM
+
+Implement official Google AdSense integration.
+
+Supported formats:
+
+- Auto Ads.
+- Header banner advertisements.
+- Homepage display advertisements.
+- In-content advertisements.
+- In-feed advertisements.
+- Multiplex advertisements where available.
+- Footer advertisements.
+- Desktop sidebar advertisements.
+- Desktop side rail advertisements.
+- Mobile anchor advertisements.
+- Google-managed vignette advertisements.
+
+Create a reusable advertisement manager.
+
+Make publisher ID and manual ad slot IDs configurable.
+
+Use the official Google AdSense script.
+
+Load the script only once.
+
+Use multiple advertising placements on substantial content pages.
+
+Do not display every possible advertisement simultaneously.
+
+## 16. MULTIPLE ADVERTISEMENT LOCATIONS
+
+Support configurable placement opportunities:
+
+- Below the header.
+- Below the homepage introduction.
+- Below the main lottery checking section.
+- Between substantial homepage content sections.
+- Within the lottery checking guide.
+- Within the historical results guide.
+- Within the prize claiming guide.
+- Within useful FAQ content.
+- Desktop left sidebar.
+- Desktop right sidebar.
+- Above the footer.
+- Google-managed anchor placement.
+- Google-managed side rail placement.
+- Google-managed vignette placement.
+
+Do not display advertisements on navigation-only pages, loading screens, empty pages or administrator pages.
+
+Ensure the quantity of useful publisher content exceeds advertising and promotional material.
+
+Reserve advertisement space to prevent layout movement.
+
+Keep advertisements safely separated from lottery buttons.
+
+## 17. ADVERTISEMENT AND EXTERNAL NAVIGATION WORKFLOW
+
+When a user clicks an external lottery checking button:
+
+1. Record a legitimate outbound navigation event where analytics consent permits.
+2. Use normal link navigation to The Thaiger.
+3. Allow an eligible official Google vignette advertisement if Google chooses to serve one.
+4. Continue navigation after dismissal or when no advertisement is available.
+5. Open the verified destination.
+
+External destination:
+
+https://thethaiger.com/thai-lottery
+
+Do not intercept clicks to generate unauthorized advertisements.
+
+Do not use forced advertisement timers.
+
+Do not create advertisement-only redirect pages.
+
+Do not require users to click or complete advertisements.
+
+Do not place our advertisements on The Thaiger website.
+
+Do not interfere with browser back navigation.
+
+Use the same navigation behavior whether advertisements are enabled, blocked or unavailable.
+
+## 18. GOOGLE ADMOB SUPPORT
+
+Keep optional native Android application support.
+
+Suggested Android package name:
+
+online.thailotterycheck.app
+
+Use the official Google Mobile Ads SDK for Android.
+
+Support:
+
+- Adaptive banner advertisements.
+- Native advertisements.
+- Interstitial advertisements at appropriate natural transitions.
+
+Use official test advertisements during development.
+
+Do not use AdMob ad unit IDs directly on the browser website.
+
+Use AdSense for the browser website and PWA.
+
+Only activate native mobile advertising after relevant app store and advertising requirements are met.
+
+## 19. ADD TO HOME SCREEN AND PWA
+
+Create a fully installable Progressive Web App.
+
+Application name: ThaiLotteryCheck
+
+Production domain:
+https://thailotterycheck.online
+
+Add prominent installation buttons in:
+
+- Homepage hero section.
+- Mobile navigation.
+- Desktop navigation.
+- Footer.
+- Optional dismissible installation banner.
+
+Thai button text:
+
+เพิ่มไปยังหน้าจอหลัก
+
+ติดตั้งแอปฟรี
+
+English button text:
+
+Add to Home Screen
+
+Install Free App
+
+Implement:
+
+- Web app manifest.
+- Service worker.
+- 192x192 application icon.
+- 512x512 application icon.
+- Maskable icons.
+- Apple touch icon.
+- Standalone display mode.
+- Theme colors.
+- Application shortcuts.
+- Native installation prompt where supported.
+- Android installation support.
+- Desktop installation support.
+- Manual iPhone and iPad installation instructions.
+
+Hide unnecessary installation buttons when installation can be reliably detected.
+
+Do not require advertisement interaction to install the website.
+
+## 20. USER ENGAGEMENT
+
+Increase genuine returning visitors through useful features:
+
+- Installable PWA.
+- Quick lottery checking links.
+- Verified draw schedules.
+- Useful prize information.
+- Historical checking guides.
+- Thai and English interfaces.
+- LINE sharing.
+- Facebook sharing.
+- Copy website link.
+- Native mobile sharing.
+- Optional new-result notifications where a verified source is available.
+- Fast page loading.
+- Professional mobile navigation.
+
+Do not use misleading notifications, fake results, artificial urgency or guaranteed winning claims.
+
+## 21. ANALYTICS
+
+Integrate Google Analytics 4 with appropriate privacy controls.
+
+Track:
+
+- Page views.
+- Genuine website visits.
+- Organic search traffic.
+- Returning users.
+- Landing page performance.
+- External lottery checker clicks.
+- Install button clicks.
+- Supported PWA installation events.
+- Language changes.
+- Sharing events.
+- Device categories.
+- Country-level traffic.
+
+Do not track users on The Thaiger website without authorization.
+
+Do not collect lottery ticket numbers.
+
+Do not fabricate advertisement impressions or revenue.
+
+## 22. ADMINISTRATOR DASHBOARD
+
+Create a secure premium administrator dashboard.
+
+Include:
+
+- Daily visitors.
+- Monthly visitors.
+- Organic Google traffic.
+- Returning visitors.
+- Popular pages.
+- Popular search queries.
+- Outbound lottery checker clicks.
+- SEO performance.
+- Keyword management.
+- AdSense publisher configuration.
+- Advertisement slot configuration.
+- Advertisement placement controls.
+- Advertisement enable/disable settings.
+- Global advertisement kill switch.
+- Actual authorized revenue reporting.
+- PWA installation management.
+- Theme customization.
+- Content management.
+- External destination management.
+- Legal page management.
+- Website health monitoring.
+- Broken link monitoring.
+
+Use actual reporting data.
+
+Clearly distinguish estimated revenue, finalized revenue and unavailable integrations.
+
+Protect administrator settings using server-side authorization.
+
+## 23. PERFORMANCE OPTIMIZATION
+
+Target excellent Google Core Web Vitals.
+
+- LCP at or below 2.5 seconds.
+- INP at or below 200 milliseconds.
+- CLS at or below 0.1.
+
+Use:
+
+- Cloudflare CDN.
+- Static generation where appropriate.
+- Optimized caching.
+- Lightweight animations.
+- Optimized Thai fonts.
+- Image compression.
+- WebP or AVIF images.
+- Lazy loading.
+- Code splitting.
+- Minimal JavaScript.
+- Deferred nonessential scripts.
+- Stable advertisement containers.
+- Mobile-friendly responsive layouts.
+
+Use Lighthouse and PageSpeed Insights.
+
+Do not sacrifice website speed for excessive advertisements.
+
+Report actual measured performance rather than guaranteed scores.
+
+## 24. DOMAIN AND DEPLOYMENT
+
+Use my existing purchased domain:
+
+thailotterycheck.online
+
+Canonical production URL:
+
+https://thailotterycheck.online
+
+Redirect www.thailotterycheck.online to the canonical non-www domain.
+
+Deploy through compatible Cloudflare hosting.
+
+Provide:
+
+- HTTPS configuration.
+- DNS setup instructions.
+- SSL configuration.
+- Production deployment commands.
+- Environment configuration.
+- Automatic caching.
+- Security headers.
+- Error monitoring.
+- Backup procedures.
+
+Do not require paid infrastructure unless necessary and approved.
+
+The system must remain online continuously without depending on my personal computer.
+
+## 25. GOOGLE SEARCH CONSOLE AND SITEMAP
+
+Create:
+
+https://thailotterycheck.online/sitemap.xml
+
+https://thailotterycheck.online/robots.txt
+
+https://thailotterycheck.online/ads.txt
+
+For an optional Android application:
+
+https://thailotterycheck.online/app-ads.txt
+
+Provide Google Search Console domain verification instructions.
+
+Explain how to:
+
+- Add the domain property.
+- Configure DNS verification.
+- Submit the sitemap.
+- Inspect important URLs.
+- Monitor indexing.
+- Monitor search performance.
+- Identify technical SEO problems.
+
+Do not claim automatic Google approval or guaranteed first-page rankings.
+
+## 26. LEGAL AND PRIVACY REQUIREMENTS
+
+Create original Thai and English legal pages.
+
+Include:
+
+- Privacy Policy.
+- Terms and Conditions.
+- Cookie Policy.
+- Cookie Settings.
+- About Us.
+- Contact Us.
+- Disclaimer.
+- External data source attribution.
+
+Clearly state that ThaiLotteryCheck is an independent informational website.
+
+It is not affiliated with The Thaiger or the Thai Government Lottery Office.
+
+Actual external ticket checking takes place on the identified third-party website.
+
+Do not sell lottery tickets, accept bets, offer predictions, process gambling payments or promote unauthorized gambling services.
+
+Comply with applicable Thailand privacy requirements and Google advertising consent requirements.
+
+## 27. COMPLETE TESTING
+
+Test every implemented feature.
+
+Required checks:
+
+- All external lottery buttons open the correct destination.
+- No advertisement blocks access.
+- Navigation works without advertisements.
+- Browser back navigation works.
+- PWA installation works in supported browsers.
+- iPhone installation instructions are correct.
+- Mobile layout works correctly.
+- Desktop layout works correctly.
+- Thai and English content is displayed correctly.
+- SEO titles and descriptions are unique.
+- Canonical URLs are correct.
+- Sitemap is valid.
+- Public pages are indexable.
+- Private pages are protected.
+- Advertisement scripts are not duplicated.
+- Advertisement placements are responsive.
+- Consent controls operate correctly.
+- Administrator authentication is secure.
+- Broken links are resolved.
+- Production build succeeds.
+- Actual performance is measured.
+- No fake data or unsupported claims appear.
+
+Fix all reproducible issues.
+
+Clearly report integrations that require real credentials, advertiser approval or production testing.
+
+## 28. FINAL DELIVERABLES
+
+Generate:
+
+1. Complete functional website.
+2. Premium responsive design.
+3. Original brand assets.
+4. Correct external lottery checker integration.
+5. Complete Thai SEO keyword library.
+6. English SEO keyword library.
+7. Keyword-to-page mapping.
+8. Date-specific SEO keyword configuration.
+9. SEO administrator dashboard.
+10. Search Console integration support.
+11. Google Analytics integration.
+12. Google AdSense integration.
+13. Multiple advertising placement components.
+14. Google vignette configuration guide.
+15. PWA installation.
+16. Add to Home Screen buttons.
+17. Application icons.
+18. Service worker.
+19. Legal pages.
+20. XML sitemap.
+21. robots.txt.
+22. ads.txt configuration.
+23. Optional Android AdMob support.
+24. Cloudflare deployment configuration.
+25. Existing domain connection guide.
+26. Environment variable template.
+27. Automated tests.
+28. Security documentation.
+29. Administrator documentation.
+30. Production launch checklist.
+
+## 29. FINAL IMPLEMENTATION REQUIREMENTS
+
+Preserve all existing working features.
+
+Implement the requested improvements without breaking the project.
+
+Ensure every visible button performs its intended function.
+
+Do not leave unfinished placeholders disguised as working features.
+
+Keep the website attractive, fast, mobile-friendly, useful and search-engine optimized.
+
+The goal is maximum sustainable organic audience growth and legitimate advertising revenue.
+
+Do not guarantee Google ranking, traffic, advertising approval or earnings.
+
+Use my purchased domain throughout the complete project:
+
+https://thailotterycheck.online
+
+Use this external lottery checking destination:
+
+https://thethaiger.com/thai-lottery
+
+Complete the implementation, run available tests, fix reproducible errors and provide an honest production readiness report.

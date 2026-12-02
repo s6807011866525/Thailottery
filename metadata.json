@@ -1,0 +1,6 @@
+{
+  "name": "ThaiLotteryCheck",
+  "description": "ตรวจหวยออนไลน์ ตรวจสลากกินแบ่งรัฐบาลล่าสุด | ThaiLotteryCheck",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

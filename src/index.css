@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: 'Prompt', 'Inter', sans-serif;
+    background-color: #F7F8F4;
+    color: #101B2D;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.bg-royal-emerald {
+  background-color: #072C23;
+}
+
+.text-royal-emerald {
+  color: #072C23;
+}
+
+.bg-jade-green {
+  background-color: #096344;
+}
+
+.text-jade-green {
+  color: #096344;
+}
+
+.bg-luxury-gold {
+  background-color: #E9C36C;
+}
+
+.text-luxury-gold {
+  color: #E9C36C;
+}
+
+.border-luxury-gold {
+  border-color: #E9C36C;
+}
+
+.bg-champagne-gold {
+  background-color: #FCF5E5;
+}
+
+.bg-midnight-navy {
+  background-color: #101B2D;
+}
