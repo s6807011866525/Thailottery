@@ -34,11 +34,11 @@ export const Home: React.FC<HomeProps> = ({ language, onNavigate }) => {
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight">
             {language === 'th' ? (
               <>
-                ตรวจหวยออนไลน์ <span className="text-luxury-gold">ตรวจสลากกินแบ่งรัฐบาล</span> ล่าสุด
+                ตรวจหวยออนไลน์ <span className="text-luxury-gold">ตรวจสลากกินแบ่ง</span> ล่าสุด
               </>
             ) : (
               <>
-                Thai Government <span className="text-luxury-gold">Lottery Check</span> & Results
+                Thai <span className="text-luxury-gold">Lottery Check</span> & Results
               </>
             )}
           </h1>
